@@ -1,27 +1,5 @@
 [
   {
-    "id": "jleague-187-1797447780000",
-    "api_match_id": "jleague-187-1797447780000",
-    "competition_name": "J.League",
-    "round": "第１６節第２日",
-    "kickoff_datetime_jst": "2026-12-16T19:03:00.000Z",
-    "home_team": "Ｇ大阪",
-    "away_team": "柏",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "jleague-188-1797447780000",
-    "api_match_id": "jleague-188-1797447780000",
-    "competition_name": "J.League",
-    "round": "第１６節第２日",
-    "kickoff_datetime_jst": "2026-12-16T19:03:00.000Z",
-    "home_team": "鹿島",
-    "away_team": "町田",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
     "id": "558482",
     "api_match_id": "558482",
     "competition_name": "Serie A",
@@ -78,8 +56,8 @@
     "status": "TIMED"
   },
   {
-    "id": "proleague-0-1797468605503",
-    "api_match_id": "proleague-0-1797468605503",
+    "id": "proleague-0-1797547374290",
+    "api_match_id": "proleague-0-1797547374290",
     "competition_name": "Jupiler Pro League",
     "round": null,
     "kickoff_datetime_jst": "2026-12-19T04:45:00.000Z",
@@ -507,8 +485,8 @@
     "status": "SCHEDULED"
   },
   {
-    "id": "proleague-1-1797468605503",
-    "api_match_id": "proleague-1-1797468605503",
+    "id": "proleague-1-1797547374290",
+    "api_match_id": "proleague-1-1797547374290",
     "competition_name": "Jupiler Pro League",
     "round": null,
     "kickoff_datetime_jst": "2026-12-20T00:00:00.000Z",
@@ -560,8 +538,8 @@
     "status": "TIMED"
   },
   {
-    "id": "proleague-2-1797468605503",
-    "api_match_id": "proleague-2-1797468605503",
+    "id": "proleague-2-1797547374290",
+    "api_match_id": "proleague-2-1797547374290",
     "competition_name": "Jupiler Pro League",
     "round": null,
     "kickoff_datetime_jst": "2026-12-20T02:15:00.000Z",
@@ -655,8 +633,8 @@
     "status": "TIMED"
   },
   {
-    "id": "proleague-3-1797468605503",
-    "api_match_id": "proleague-3-1797468605503",
+    "id": "proleague-3-1797547374290",
+    "api_match_id": "proleague-3-1797547374290",
     "competition_name": "Jupiler Pro League",
     "round": null,
     "kickoff_datetime_jst": "2026-12-20T04:45:00.000Z",
@@ -666,8 +644,8 @@
     "status": "TIMED"
   },
   {
-    "id": "proleague-4-1797468605503",
-    "api_match_id": "proleague-4-1797468605503",
+    "id": "proleague-4-1797547374290",
+    "api_match_id": "proleague-4-1797547374290",
     "competition_name": "Jupiler Pro League",
     "round": null,
     "kickoff_datetime_jst": "2026-12-20T04:45:00.000Z",
@@ -747,8 +725,8 @@
     "status": "TIMED"
   },
   {
-    "id": "proleague-5-1797468605503",
-    "api_match_id": "proleague-5-1797468605503",
+    "id": "proleague-5-1797547374290",
+    "api_match_id": "proleague-5-1797547374290",
     "competition_name": "Jupiler Pro League",
     "round": null,
     "kickoff_datetime_jst": "2026-12-20T21:30:00.000Z",
@@ -884,8 +862,8 @@
     "status": "TIMED"
   },
   {
-    "id": "proleague-6-1797468605503",
-    "api_match_id": "proleague-6-1797468605503",
+    "id": "proleague-6-1797547374290",
+    "api_match_id": "proleague-6-1797547374290",
     "competition_name": "Jupiler Pro League",
     "round": null,
     "kickoff_datetime_jst": "2026-12-21T00:00:00.000Z",
@@ -990,7 +968,7 @@
     "home_team_id": "82",
     "away_team_id": "88",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "2026-12-20 16:00:00Z"
   },
   {
     "id": "564790",
@@ -1007,8 +985,8 @@
     "status": "TIMED"
   },
   {
-    "id": "proleague-7-1797468605503",
-    "api_match_id": "proleague-7-1797468605503",
+    "id": "proleague-7-1797547374290",
+    "api_match_id": "proleague-7-1797547374290",
     "competition_name": "Jupiler Pro League",
     "round": null,
     "kickoff_datetime_jst": "2026-12-21T02:30:00.000Z",
@@ -1032,8 +1010,8 @@
     "status": "TIMED"
   },
   {
-    "id": "proleague-8-1797468605503",
-    "api_match_id": "proleague-8-1797468605503",
+    "id": "proleague-8-1797547374290",
+    "api_match_id": "proleague-8-1797547374290",
     "competition_name": "Jupiler Pro League",
     "round": null,
     "kickoff_datetime_jst": "2026-12-21T03:15:00.000Z",
