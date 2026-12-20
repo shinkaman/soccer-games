@@ -1,196 +1,5 @@
 [
   {
-    "id": "558482",
-    "api_match_id": "558482",
-    "competition_name": "Serie A",
-    "competition_id": "2019",
-    "round": "第16節",
-    "kickoff_datetime_jst": "2026-12-19T02:30:00.000Z",
-    "home_team": "Frosinone Calcio",
-    "away_team": "SS Lazio",
-    "home_team_id": "470",
-    "away_team_id": "110",
-    "has_japanese_player": false,
-    "status": "FINISHED"
-  },
-  {
-    "id": "558794",
-    "api_match_id": "558794",
-    "competition_name": "Eredivisie",
-    "competition_id": "2003",
-    "round": "第17節",
-    "kickoff_datetime_jst": "2026-12-19T04:00:00.000Z",
-    "home_team": "Telstar 1963",
-    "away_team": "Willem II Tilburg",
-    "home_team_id": "1912",
-    "away_team_id": "672",
-    "has_japanese_player": false,
-    "status": "FINISHED"
-  },
-  {
-    "id": "565894",
-    "api_match_id": "565894",
-    "competition_name": "Bundesliga",
-    "competition_id": "2002",
-    "round": "第14節",
-    "kickoff_datetime_jst": "2026-12-19T04:30:00.000Z",
-    "home_team": "FC Bayern München",
-    "away_team": "SV Werder Bremen",
-    "home_team_id": "5",
-    "away_team_id": "12",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "558486",
-    "api_match_id": "558486",
-    "competition_name": "Serie A",
-    "competition_id": "2019",
-    "round": "第16節",
-    "kickoff_datetime_jst": "2026-12-19T04:45:00.000Z",
-    "home_team": "US Lecce",
-    "away_team": "FC Internazionale Milano",
-    "home_team_id": "5890",
-    "away_team_id": "108",
-    "has_japanese_player": false,
-    "status": "FINISHED"
-  },
-  {
-    "id": "proleague-0-1797717496630",
-    "api_match_id": "proleague-0-1797717496630",
-    "competition_name": "Jupiler Pro League",
-    "round": null,
-    "kickoff_datetime_jst": "2026-12-19T04:45:00.000Z",
-    "home_team": "Royal Antwerp FC",
-    "away_team": "OH Leuven",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "562021",
-    "api_match_id": "562021",
-    "competition_name": "Championship",
-    "competition_id": "2016",
-    "round": "第22節",
-    "kickoff_datetime_jst": "2026-12-19T05:00:00.000Z",
-    "home_team": "West Bromwich Albion FC",
-    "away_team": "Sheffield United FC",
-    "home_team_id": "74",
-    "away_team_id": "356",
-    "has_japanese_player": false,
-    "status": "FINISHED"
-  },
-  {
-    "id": "jleague-189-1797685380000",
-    "api_match_id": "jleague-189-1797685380000",
-    "competition_name": "J.League",
-    "round": "第２０節第１日",
-    "kickoff_datetime_jst": "2026-12-19T13:03:00.000Z",
-    "home_team": "千葉",
-    "away_team": "Ｃ大阪",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "jleague-190-1797685380000",
-    "api_match_id": "jleague-190-1797685380000",
-    "competition_name": "J.League",
-    "round": "第２０節第１日",
-    "kickoff_datetime_jst": "2026-12-19T13:03:00.000Z",
-    "home_team": "京都",
-    "away_team": "岡山",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "jleague-191-1797688980000",
-    "api_match_id": "jleague-191-1797688980000",
-    "competition_name": "J.League",
-    "round": "第２０節第１日",
-    "kickoff_datetime_jst": "2026-12-19T14:03:00.000Z",
-    "home_team": "名古屋",
-    "away_team": "広島",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "jleague-192-1797689100000",
-    "api_match_id": "jleague-192-1797689100000",
-    "competition_name": "J.League",
-    "round": "第２０節第１日",
-    "kickoff_datetime_jst": "2026-12-19T14:05:00.000Z",
-    "home_team": "水戸",
-    "away_team": "FC東京",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "jleague-193-1797690780000",
-    "api_match_id": "jleague-193-1797690780000",
-    "competition_name": "J.League",
-    "round": "第２０節第１日",
-    "kickoff_datetime_jst": "2026-12-19T14:33:00.000Z",
-    "home_team": "福岡",
-    "away_team": "清水",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "jleague-194-1797690780000",
-    "api_match_id": "jleague-194-1797690780000",
-    "competition_name": "J.League",
-    "round": "第２０節第１日",
-    "kickoff_datetime_jst": "2026-12-19T14:33:00.000Z",
-    "home_team": "長崎",
-    "away_team": "浦和",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "jleague-195-1797692580000",
-    "api_match_id": "jleague-195-1797692580000",
-    "competition_name": "J.League",
-    "round": "第２０節第１日",
-    "kickoff_datetime_jst": "2026-12-19T15:03:00.000Z",
-    "home_team": "鹿島",
-    "away_team": "東京Ｖ",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "jleague-196-1797692580000",
-    "api_match_id": "jleague-196-1797692580000",
-    "competition_name": "J.League",
-    "round": "第２０節第１日",
-    "kickoff_datetime_jst": "2026-12-19T15:03:00.000Z",
-    "home_team": "神戸",
-    "away_team": "横浜FM",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "jleague-197-1797696180000",
-    "api_match_id": "jleague-197-1797696180000",
-    "competition_name": "J.League",
-    "round": "第２０節第１日",
-    "kickoff_datetime_jst": "2026-12-19T16:03:00.000Z",
-    "home_team": "川崎Ｆ",
-    "away_team": "柏",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "jleague-198-1797696180000",
-    "api_match_id": "jleague-198-1797696180000",
-    "competition_name": "J.League",
-    "round": "第２０節第１日",
-    "kickoff_datetime_jst": "2026-12-19T16:03:00.000Z",
-    "home_team": "Ｇ大阪",
-    "away_team": "町田",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
     "id": "560695",
     "api_match_id": "560695",
     "competition_name": "Premier League",
@@ -202,7 +11,7 @@
     "home_team_id": "402",
     "away_team_id": "67",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "562014",
@@ -216,7 +25,7 @@
     "home_team_id": "387",
     "away_team_id": "715",
     "has_japanese_player": true,
-    "status": "SCHEDULED"
+    "status": "FINISHED"
   },
   {
     "id": "562016",
@@ -230,7 +39,7 @@
     "home_team_id": "384",
     "away_team_id": "348",
     "has_japanese_player": false,
-    "status": "SCHEDULED"
+    "status": "FINISHED"
   },
   {
     "id": "562022",
@@ -244,7 +53,7 @@
     "home_team_id": "332",
     "away_team_id": "563",
     "has_japanese_player": true,
-    "status": "SCHEDULED"
+    "status": "FINISHED"
   },
   {
     "id": "562023",
@@ -258,7 +67,7 @@
     "home_team_id": "72",
     "away_team_id": "1081",
     "has_japanese_player": false,
-    "status": "SCHEDULED"
+    "status": "FINISHED"
   },
   {
     "id": "562024",
@@ -272,7 +81,7 @@
     "home_team_id": "346",
     "away_team_id": "60",
     "has_japanese_player": true,
-    "status": "SCHEDULED"
+    "status": "FINISHED"
   },
   {
     "id": "564797",
@@ -314,7 +123,7 @@
     "home_team_id": "719",
     "away_team_id": "7",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "565896",
@@ -328,7 +137,7 @@
     "home_team_id": "3",
     "away_team_id": "19",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "565899",
@@ -342,7 +151,7 @@
     "home_team_id": "15",
     "away_team_id": "1",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "565901",
@@ -356,7 +165,7 @@
     "home_team_id": "16",
     "away_team_id": "29",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "560692",
@@ -370,7 +179,7 @@
     "home_team_id": "341",
     "away_team_id": "63",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "560696",
@@ -384,7 +193,7 @@
     "home_team_id": "65",
     "away_team_id": "322",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "560698",
@@ -398,7 +207,7 @@
     "home_team_id": "1044",
     "away_team_id": "1076",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "562013",
@@ -412,7 +221,7 @@
     "home_team_id": "343",
     "away_team_id": "325",
     "has_japanese_player": false,
-    "status": "SCHEDULED"
+    "status": "FINISHED"
   },
   {
     "id": "562015",
@@ -426,7 +235,7 @@
     "home_team_id": "68",
     "away_team_id": "76",
     "has_japanese_player": false,
-    "status": "SCHEDULED"
+    "status": "FINISHED"
   },
   {
     "id": "562017",
@@ -440,7 +249,7 @@
     "home_team_id": "328",
     "away_team_id": "70",
     "has_japanese_player": true,
-    "status": "SCHEDULED"
+    "status": "FINISHED"
   },
   {
     "id": "562018",
@@ -454,7 +263,7 @@
     "home_team_id": "342",
     "away_team_id": "1126",
     "has_japanese_player": false,
-    "status": "SCHEDULED"
+    "status": "FINISHED"
   },
   {
     "id": "562019",
@@ -468,7 +277,7 @@
     "home_team_id": "404",
     "away_team_id": "69",
     "has_japanese_player": true,
-    "status": "SCHEDULED"
+    "status": "FINISHED"
   },
   {
     "id": "562020",
@@ -482,11 +291,11 @@
     "home_team_id": "340",
     "away_team_id": "59",
     "has_japanese_player": true,
-    "status": "SCHEDULED"
+    "status": "FINISHED"
   },
   {
-    "id": "proleague-1-1797717496630",
-    "api_match_id": "proleague-1-1797717496630",
+    "id": "proleague-1-1797804797461",
+    "api_match_id": "proleague-1-1797804797461",
     "competition_name": "Jupiler Pro League",
     "round": null,
     "kickoff_datetime_jst": "2026-12-20T00:00:00.000Z",
@@ -538,8 +347,8 @@
     "status": "FINISHED"
   },
   {
-    "id": "proleague-2-1797717496630",
-    "api_match_id": "proleague-2-1797717496630",
+    "id": "proleague-2-1797804797461",
+    "api_match_id": "proleague-2-1797804797461",
     "competition_name": "Jupiler Pro League",
     "round": null,
     "kickoff_datetime_jst": "2026-12-20T02:15:00.000Z",
@@ -560,7 +369,7 @@
     "home_team_id": "64",
     "away_team_id": "73",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "565898",
@@ -574,7 +383,7 @@
     "home_team_id": "721",
     "away_team_id": "4",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "564792",
@@ -633,8 +442,8 @@
     "status": "FINISHED"
   },
   {
-    "id": "proleague-3-1797717496630",
-    "api_match_id": "proleague-3-1797717496630",
+    "id": "proleague-3-1797804797461",
+    "api_match_id": "proleague-3-1797804797461",
     "competition_name": "Jupiler Pro League",
     "round": null,
     "kickoff_datetime_jst": "2026-12-20T04:45:00.000Z",
@@ -644,8 +453,8 @@
     "status": "FINISHED"
   },
   {
-    "id": "proleague-4-1797717496630",
-    "api_match_id": "proleague-4-1797717496630",
+    "id": "proleague-4-1797804797461",
+    "api_match_id": "proleague-4-1797804797461",
     "competition_name": "Jupiler Pro League",
     "round": null,
     "kickoff_datetime_jst": "2026-12-20T04:45:00.000Z",
@@ -666,7 +475,7 @@
     "home_team_id": "676",
     "away_team_id": "673",
     "has_japanese_player": false,
-    "status": "IN_PLAY"
+    "status": "FINISHED"
   },
   {
     "id": "564793",
@@ -680,7 +489,7 @@
     "home_team_id": "81",
     "away_team_id": "92",
     "has_japanese_player": true,
-    "status": "IN_PLAY"
+    "status": "FINISHED"
   },
   {
     "id": "567391",
@@ -694,7 +503,7 @@
     "home_team_id": "712",
     "away_team_id": "6618",
     "has_japanese_player": true,
-    "status": "IN_PLAY"
+    "status": "FINISHED"
   },
   {
     "id": "558798",
@@ -708,7 +517,7 @@
     "home_team_id": "1915",
     "away_team_id": "680",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "558484",
@@ -722,18 +531,18 @@
     "home_team_id": "99",
     "away_team_id": "103",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
-    "id": "proleague-5-1797717496630",
-    "api_match_id": "proleague-5-1797717496630",
+    "id": "proleague-5-1797804797461",
+    "api_match_id": "proleague-5-1797804797461",
     "competition_name": "Jupiler Pro League",
     "round": null,
     "kickoff_datetime_jst": "2026-12-20T21:30:00.000Z",
     "home_team": "Standard de Liège",
     "away_team": "RSC Anderlecht",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "564795",
@@ -747,7 +556,7 @@
     "home_team_id": "87",
     "away_team_id": "84",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "558792",
@@ -761,7 +570,7 @@
     "home_team_id": "1909",
     "away_team_id": "677",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "558797",
@@ -775,7 +584,7 @@
     "home_team_id": "675",
     "away_team_id": "666",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "560693",
@@ -789,7 +598,7 @@
     "home_team_id": "397",
     "away_team_id": "349",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "560694",
@@ -803,7 +612,7 @@
     "home_team_id": "351",
     "away_team_id": "62",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "560697",
@@ -817,7 +626,7 @@
     "home_team_id": "71",
     "away_team_id": "354",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "558487",
@@ -831,7 +640,7 @@
     "home_team_id": "586",
     "away_team_id": "104",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "558488",
@@ -845,7 +654,7 @@
     "home_team_id": "454",
     "away_team_id": "5911",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "565897",
@@ -859,18 +668,18 @@
     "home_team_id": "17",
     "away_team_id": "10",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
-    "id": "proleague-6-1797717496630",
-    "api_match_id": "proleague-6-1797717496630",
+    "id": "proleague-6-1797804797461",
+    "api_match_id": "proleague-6-1797804797461",
     "competition_name": "Jupiler Pro League",
     "round": null,
     "kickoff_datetime_jst": "2026-12-21T00:00:00.000Z",
     "home_team": "STVV",
     "away_team": "KV Kortrijk",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "564794",
@@ -884,7 +693,7 @@
     "home_team_id": "558",
     "away_team_id": "78",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "567390",
@@ -898,7 +707,7 @@
     "home_team_id": "5529",
     "away_team_id": "583",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "558796",
@@ -912,7 +721,7 @@
     "home_team_id": "718",
     "away_team_id": "678",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "560699",
@@ -926,7 +735,7 @@
     "home_team_id": "57",
     "away_team_id": "66",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "565900",
@@ -940,7 +749,7 @@
     "home_team_id": "28",
     "away_team_id": "2",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "558485",
@@ -954,7 +763,7 @@
     "home_team_id": "107",
     "away_team_id": "115",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "564789",
@@ -968,7 +777,7 @@
     "home_team_id": "82",
     "away_team_id": "88",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "564790",
@@ -982,18 +791,18 @@
     "home_team_id": "263",
     "away_team_id": "285",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
-    "id": "proleague-7-1797717496630",
-    "api_match_id": "proleague-7-1797717496630",
+    "id": "proleague-7-1797804797461",
+    "api_match_id": "proleague-7-1797804797461",
     "competition_name": "Jupiler Pro League",
     "round": null,
     "kickoff_datetime_jst": "2026-12-21T02:30:00.000Z",
     "home_team": "Royale Union Saint-Gilloise",
     "away_team": "Club Brugge",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "567386",
@@ -1007,18 +816,18 @@
     "home_team_id": "9136",
     "away_team_id": "5575",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
-    "id": "proleague-8-1797717496630",
-    "api_match_id": "proleague-8-1797717496630",
+    "id": "proleague-8-1797804797461",
+    "api_match_id": "proleague-8-1797804797461",
     "competition_name": "Jupiler Pro League",
     "round": null,
     "kickoff_datetime_jst": "2026-12-21T03:15:00.000Z",
     "home_team": "KVC Westerlo",
     "away_team": "KAA Gent",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "565893",
@@ -1032,7 +841,7 @@
     "home_team_id": "6",
     "away_team_id": "18",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "558795",
@@ -1046,7 +855,7 @@
     "home_team_id": "674",
     "away_team_id": "684",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "558483",
@@ -1060,7 +869,7 @@
     "home_team_id": "102",
     "away_team_id": "113",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "564796",
@@ -1074,7 +883,7 @@
     "home_team_id": "560",
     "away_team_id": "86",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "567389",
@@ -1088,7 +897,7 @@
     "home_team_id": "5530",
     "away_team_id": "5543",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "IN_PLAY"
   },
   {
     "id": "567383",
@@ -1482,6 +1291,62 @@
     "home_team_id": "67",
     "away_team_id": "65",
     "has_japanese_player": false,
+    "status": "TIMED"
+  },
+  {
+    "id": "560706",
+    "api_match_id": "560706",
+    "competition_name": "Premier League",
+    "competition_id": "2021",
+    "round": "第17節",
+    "kickoff_datetime_jst": "2026-12-27T23:00:00.000Z",
+    "home_team": "Coventry City FC",
+    "away_team": "Chelsea FC",
+    "home_team_id": "1076",
+    "away_team_id": "61",
+    "has_japanese_player": true,
+    "status": "TIMED"
+  },
+  {
+    "id": "567395",
+    "api_match_id": "567395",
+    "competition_name": "Primeira Liga",
+    "competition_id": "2017",
+    "round": "第16節",
+    "kickoff_datetime_jst": "2026-12-28T00:30:00.000Z",
+    "home_team": "CD Santa Clara",
+    "away_team": "CF Estrela da Amadora",
+    "home_team_id": "5530",
+    "away_team_id": "9136",
+    "has_japanese_player": false,
+    "status": "TIMED"
+  },
+  {
+    "id": "560703",
+    "api_match_id": "560703",
+    "competition_name": "Premier League",
+    "competition_id": "2021",
+    "round": "第17節",
+    "kickoff_datetime_jst": "2026-12-28T01:30:00.000Z",
+    "home_team": "Manchester United FC",
+    "away_team": "Nottingham Forest FC",
+    "home_team_id": "66",
+    "away_team_id": "351",
+    "has_japanese_player": false,
+    "status": "TIMED"
+  },
+  {
+    "id": "560704",
+    "api_match_id": "560704",
+    "competition_name": "Premier League",
+    "competition_id": "2021",
+    "round": "第17節",
+    "kickoff_datetime_jst": "2026-12-28T04:00:00.000Z",
+    "home_team": "Crystal Palace FC",
+    "away_team": "Arsenal FC",
+    "home_team_id": "354",
+    "away_team_id": "57",
+    "has_japanese_player": true,
     "status": "TIMED"
   }
 ]
