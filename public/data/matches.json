@@ -1,243 +1,5 @@
 [
   {
-    "id": "562044",
-    "api_match_id": "562044",
-    "competition_name": "Championship",
-    "competition_id": "2016",
-    "round": "第24節",
-    "kickoff_datetime_jst": "2026-12-30T03:00:00.000Z",
-    "home_team": "Wrexham AFC",
-    "away_team": "Blackburn Rovers FC",
-    "home_team_id": "404",
-    "away_team_id": "59",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "567393",
-    "api_match_id": "567393",
-    "competition_name": "Primeira Liga",
-    "competition_id": "2017",
-    "round": "第16節",
-    "kickoff_datetime_jst": "2026-12-30T03:45:00.000Z",
-    "home_team": "Casa Pia AC",
-    "away_team": "FC Famalicão",
-    "home_team_id": "6618",
-    "away_team_id": "5531",
-    "has_japanese_player": false,
-    "status": "FINISHED"
-  },
-  {
-    "id": "560716",
-    "api_match_id": "560716",
-    "competition_name": "Premier League",
-    "competition_id": "2021",
-    "round": "第18節",
-    "kickoff_datetime_jst": "2026-12-30T04:30:00.000Z",
-    "home_team": "Hull City AFC",
-    "away_team": "Leeds United FC",
-    "home_team_id": "322",
-    "away_team_id": "341",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "560719",
-    "api_match_id": "560719",
-    "competition_name": "Premier League",
-    "competition_id": "2021",
-    "round": "第18節",
-    "kickoff_datetime_jst": "2026-12-30T04:30:00.000Z",
-    "home_team": "Tottenham Hotspur FC",
-    "away_team": "Brighton & Hove Albion FC",
-    "home_team_id": "73",
-    "away_team_id": "397",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "562037",
-    "api_match_id": "562037",
-    "competition_name": "Championship",
-    "competition_id": "2016",
-    "round": "第24節",
-    "kickoff_datetime_jst": "2026-12-30T04:45:00.000Z",
-    "home_team": "West Bromwich Albion FC",
-    "away_team": "Preston North End FC",
-    "home_team_id": "74",
-    "away_team_id": "1081",
-    "has_japanese_player": false,
-    "status": "FINISHED"
-  },
-  {
-    "id": "562038",
-    "api_match_id": "562038",
-    "competition_name": "Championship",
-    "competition_id": "2016",
-    "round": "第24節",
-    "kickoff_datetime_jst": "2026-12-30T04:45:00.000Z",
-    "home_team": "Derby County FC",
-    "away_team": "Sheffield United FC",
-    "home_team_id": "342",
-    "away_team_id": "356",
-    "has_japanese_player": false,
-    "status": "FINISHED"
-  },
-  {
-    "id": "562039",
-    "api_match_id": "562039",
-    "competition_name": "Championship",
-    "competition_id": "2016",
-    "round": "第24節",
-    "kickoff_datetime_jst": "2026-12-30T04:45:00.000Z",
-    "home_team": "Swansea City AFC",
-    "away_team": "Queens Park Rangers FC",
-    "home_team_id": "72",
-    "away_team_id": "69",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "562040",
-    "api_match_id": "562040",
-    "competition_name": "Championship",
-    "competition_id": "2016",
-    "round": "第24節",
-    "kickoff_datetime_jst": "2026-12-30T04:45:00.000Z",
-    "home_team": "Watford FC",
-    "away_team": "Wolverhampton Wanderers FC",
-    "home_team_id": "346",
-    "away_team_id": "76",
-    "has_japanese_player": false,
-    "status": "FINISHED"
-  },
-  {
-    "id": "562042",
-    "api_match_id": "562042",
-    "competition_name": "Championship",
-    "competition_id": "2016",
-    "round": "第24節",
-    "kickoff_datetime_jst": "2026-12-30T04:45:00.000Z",
-    "home_team": "Norwich City FC",
-    "away_team": "Charlton Athletic FC",
-    "home_team_id": "68",
-    "away_team_id": "348",
-    "has_japanese_player": false,
-    "status": "FINISHED"
-  },
-  {
-    "id": "562043",
-    "api_match_id": "562043",
-    "competition_name": "Championship",
-    "competition_id": "2016",
-    "round": "第24節",
-    "kickoff_datetime_jst": "2026-12-30T04:45:00.000Z",
-    "home_team": "Burnley FC",
-    "away_team": "Lincoln City FC",
-    "home_team_id": "328",
-    "away_team_id": "1126",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "562046",
-    "api_match_id": "562046",
-    "competition_name": "Championship",
-    "competition_id": "2016",
-    "round": "第24節",
-    "kickoff_datetime_jst": "2026-12-30T04:45:00.000Z",
-    "home_team": "Middlesbrough FC",
-    "away_team": "Bolton Wanderers FC",
-    "home_team_id": "343",
-    "away_team_id": "60",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "562047",
-    "api_match_id": "562047",
-    "competition_name": "Championship",
-    "competition_id": "2016",
-    "round": "第24節",
-    "kickoff_datetime_jst": "2026-12-30T04:45:00.000Z",
-    "home_team": "Bristol City FC",
-    "away_team": "Stoke City FC",
-    "home_team_id": "387",
-    "away_team_id": "70",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "562048",
-    "api_match_id": "562048",
-    "competition_name": "Championship",
-    "competition_id": "2016",
-    "round": "第24節",
-    "kickoff_datetime_jst": "2026-12-30T04:45:00.000Z",
-    "home_team": "Millwall FC",
-    "away_team": "Portsmouth FC",
-    "home_team_id": "384",
-    "away_team_id": "325",
-    "has_japanese_player": false,
-    "status": "FINISHED"
-  },
-  {
-    "id": "562045",
-    "api_match_id": "562045",
-    "competition_name": "Championship",
-    "competition_id": "2016",
-    "round": "第24節",
-    "kickoff_datetime_jst": "2026-12-30T05:00:00.000Z",
-    "home_team": "Birmingham City FC",
-    "away_team": "Cardiff City FC",
-    "home_team_id": "332",
-    "away_team_id": "715",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "560720",
-    "api_match_id": "560720",
-    "competition_name": "Premier League",
-    "competition_id": "2021",
-    "round": "第18節",
-    "kickoff_datetime_jst": "2026-12-30T05:15:00.000Z",
-    "home_team": "Everton FC",
-    "away_team": "Manchester City FC",
-    "home_team_id": "62",
-    "away_team_id": "65",
-    "has_japanese_player": false,
-    "status": "FINISHED"
-  },
-  {
-    "id": "562041",
-    "api_match_id": "562041",
-    "competition_name": "Championship",
-    "competition_id": "2016",
-    "round": "第24節",
-    "kickoff_datetime_jst": "2026-12-30T05:15:00.000Z",
-    "home_team": "Southampton FC",
-    "away_team": "West Ham United FC",
-    "home_team_id": "340",
-    "away_team_id": "563",
-    "has_japanese_player": true,
-    "status": "FINISHED"
-  },
-  {
-    "id": "567397",
-    "api_match_id": "567397",
-    "competition_name": "Primeira Liga",
-    "competition_id": "2017",
-    "round": "第16節",
-    "kickoff_datetime_jst": "2026-12-30T05:45:00.000Z",
-    "home_team": "Sport Lisboa e Benfica",
-    "away_team": "Sporting Clube de Portugal",
-    "home_team_id": "1903",
-    "away_team_id": "498",
-    "has_japanese_player": false,
-    "status": "FINISHED"
-  },
-  {
     "id": "560712",
     "api_match_id": "560712",
     "competition_name": "Premier League",
@@ -249,7 +11,7 @@
     "home_team_id": "63",
     "away_team_id": "57",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "560713",
@@ -263,7 +25,7 @@
     "home_team_id": "1076",
     "away_team_id": "402",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "560715",
@@ -277,7 +39,7 @@
     "home_team_id": "67",
     "away_team_id": "351",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "560717",
@@ -291,7 +53,7 @@
     "home_team_id": "66",
     "away_team_id": "71",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "560721",
@@ -305,7 +67,7 @@
     "home_team_id": "354",
     "away_team_id": "1044",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "567400",
@@ -319,7 +81,7 @@
     "home_team_id": "582",
     "away_team_id": "7822",
     "has_japanese_player": false,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "560714",
@@ -333,7 +95,7 @@
     "home_team_id": "58",
     "away_team_id": "64",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "560718",
@@ -347,7 +109,7 @@
     "home_team_id": "349",
     "away_team_id": "61",
     "has_japanese_player": true,
-    "status": "TIMED"
+    "status": "FINISHED"
   },
   {
     "id": "emperorscup-87",
@@ -1366,6 +1128,48 @@
     "home_team_id": "341",
     "away_team_id": "65",
     "has_japanese_player": true,
+    "status": "TIMED"
+  },
+  {
+    "id": "558460",
+    "api_match_id": "558460",
+    "competition_name": "Serie A",
+    "competition_id": "2019",
+    "round": "第18節",
+    "kickoff_datetime_jst": "2027-01-08T02:30:00.000Z",
+    "home_team": "US Sassuolo Calcio",
+    "away_team": "Udinese Calcio",
+    "home_team_id": "471",
+    "away_team_id": "115",
+    "has_japanese_player": false,
+    "status": "TIMED"
+  },
+  {
+    "id": "558463",
+    "api_match_id": "558463",
+    "competition_name": "Serie A",
+    "competition_id": "2019",
+    "round": "第18節",
+    "kickoff_datetime_jst": "2027-01-08T04:45:00.000Z",
+    "home_team": "SSC Napoli",
+    "away_team": "Cagliari Calcio",
+    "home_team_id": "113",
+    "away_team_id": "104",
+    "has_japanese_player": true,
+    "status": "TIMED"
+  },
+  {
+    "id": "560734",
+    "api_match_id": "560734",
+    "competition_name": "Premier League",
+    "competition_id": "2021",
+    "round": "第20節",
+    "kickoff_datetime_jst": "2027-01-08T05:00:00.000Z",
+    "home_team": "Manchester United FC",
+    "away_team": "Newcastle United FC",
+    "home_team_id": "66",
+    "away_team_id": "67",
+    "has_japanese_player": false,
     "status": "TIMED"
   }
 ]
